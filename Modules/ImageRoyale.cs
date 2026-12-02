@@ -80,7 +80,7 @@ internal class ImageRoyale(BoneBot bot) : ModuleBase(bot)
             sendTime = time;
 
             DateTime now = DateTime.Now;
-            DateTime next = DateTime.Today.Add(sendTime.ToTimeSpan()); // Today's sendTime
+            DateTime next = now.Date.Add(sendTime.ToTimeSpan()); // Today's sendTime
             if (now > next) // If send time has passed
                 next = next.AddDays(1);
             
